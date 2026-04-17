@@ -492,7 +492,7 @@ export default function Invitation({ onClose }: InvitationProps) {
 
                 {/* Ending Names Text with Crossing Hover Details */}
                 <div className="w-full py-12 md:py-20 flex justify-center items-center overflow-visible relative z-30">
-                    <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-[7rem] font-serif text-black select-none drop-shadow-sm flex items-center justify-center gap-4 md:gap-10">
+                    <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-[7rem] font-serif text-black select-none drop-shadow-sm flex flex-col md:flex-row items-center justify-center gap-2 sm:gap-4 md:gap-10">
                         
                         {/* Groom */}
                         <div className="relative group cursor-pointer inline-block outline-none" tabIndex={0}>
